@@ -2,6 +2,7 @@
 
 **08:45 - 09:00** Introduction
 
+
 **09:00 - 09:30** Overview of IDL Arrays and Structures
 
 **09:30 - 10:30** Manipulating NetCDF Files with IDL
@@ -19,6 +20,3 @@
 **15:00 - 15:15** Break
 
 **15:15 - 16:15** Visualization of Data II
-
-
-
