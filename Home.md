@@ -1,11 +1,8 @@
 # IDL: Manipulating Scientific Data Format Files and Data Visualization
 
-**08:45 - 09:00** _Introduction_
+**08:45 - 09:15** _Introduction_
 
-
-**09:00 - 09:30** _Overview of IDL Arrays and Structures_
-
-**09:30 - 10:30** _Manipulating NetCDF Files with IDL_
+**09:15 - 10:30** _Manipulating NetCDF Files with IDL_
 
 **10:30 - 10:45** Break
 
