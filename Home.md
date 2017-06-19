@@ -1,4 +1,4 @@
-# IDL: Manipulating Scientific Data Format Files and Data Visualization
+# [IDL: Manipulating Scientific Data Format Files and Data Visualization](https://github.com/JulesKouatchou/IDL_LRC_Su2017/blob/master/Slides/IDL_ScientificDataFormatFiles_Visualization.pdf)
 
 **08:45 - 09:15** _Introduction_
 
